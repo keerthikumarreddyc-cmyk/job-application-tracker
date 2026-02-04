@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <title>Job Tracker Application</title>
+  </head>
+  <body>
+    <header>
+      <h1>Job Application Tracker</h1>
+    </header>
+
+    <form>
+      <input id="company" type="text" placeholder="Company name" />
+      <input id="role" type="text" placeholder="Role" />
+      <select>
+        <option value=""></option>
+        <option>Applied</option>
+        <option>Interview</option>
+        <option>Rejected</option>
+        <option>Offer</option>
+      </select>
+
+      <button>Add Job</button>
+    </form>
+
+    <select id="filter">
+      <option>All</option>
+      <option>Applied</option>
+<option>Interview</option>
+<option>Rejected</option>
+<option>Offer</option>
+    </select>
+
+<input id = "searchbar" type="text" placeholder="🔍Company name...">
+    <section>
+      <table>
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
